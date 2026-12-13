@@ -1,0 +1,3 @@
+DELETE FROM person
+WHERE id=105;
+SELECT * FROM person;
