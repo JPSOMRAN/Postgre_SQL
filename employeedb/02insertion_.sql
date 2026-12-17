@@ -1,5 +1,4 @@
 INSERT INTO employees (f_name, l_name, email, dept, salary, hire_date)
-
 VALUES
 ('Raj', 'Sharma', 'raj.sharma@example.com', 'IT', 50000.00, '2020-01-15'),
 ('Priya', 'Singh', 'priya.singh@example.com', 'HR', 45000.00, '2019-03-22'),
