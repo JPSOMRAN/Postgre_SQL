@@ -1,0 +1,1 @@
+ SELECT * FROM employees WHERE dept='IT' AND salary > 50000;
