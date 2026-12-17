@@ -1,5 +1,4 @@
 CREATE TABLE employees (
-    
  emp_id SERIAL PRIMARY KEY,
  f_name VARCHAR(50) NOT NULL,
  l_name VARCHAR(50) NOT NULL,
