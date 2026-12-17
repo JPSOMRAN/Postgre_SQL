@@ -1,0 +1,1 @@
+SELECT * FROM employees WHERE dept IN ('HR','IT','Finance');
