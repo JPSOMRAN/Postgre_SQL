@@ -26,7 +26,6 @@
 "Legal"	2
 */
 
-
 --SELECT dept, SUM(salary)  FROM employees GROUP BY dept;
 /*
 "IT"	280000.00
