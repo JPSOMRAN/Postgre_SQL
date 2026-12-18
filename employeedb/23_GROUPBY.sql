@@ -12,4 +12,5 @@
 "Legal"
 */
 
-SELECT dept, COUNT(emp_id) FROM employees GROUP BY dept
+--SELECT dept, COUNT(emp_id) FROM employees GROUP BY dept;
+SELECT dept, SUM(salary)  FROM employees GROUP BY dept;
