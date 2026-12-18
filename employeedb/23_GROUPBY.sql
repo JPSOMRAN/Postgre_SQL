@@ -12,4 +12,4 @@
 "Legal"
 */
 
-SELECT dept FROM employees GROUP BY dept
+SELECT dept, COUNT(emp_id) FROM employees GROUP BY dept
