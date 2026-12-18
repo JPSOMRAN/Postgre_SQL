@@ -31,6 +31,7 @@ VALUES
 ('Vladimir', 'Putin', 'vladimir.putin@example.com', 'Security', 90000.00, '2012-05-07'),
 ('Volodymyr', 'Zelenskyy', 'volodymyr.zelenskyy@example.com', 'Legal', 84000.00, '2019-05-20'),
 ('Bobzy', 'The King', 'bobzy.theking@example.com', 'Marketing', 5600.00, '2015-05-31')
+
 ON CONFLICT (email) DO UPDATE
 SET
     f_name = EXCLUDED.f_name,
