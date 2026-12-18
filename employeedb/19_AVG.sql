@@ -1,0 +1,2 @@
+SELECT AVG(salary) FROM employees;
+--52100.00000000000000
