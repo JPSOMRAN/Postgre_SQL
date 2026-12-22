@@ -1,4 +1,4 @@
-
+--ws means with separater
 /* ============================================================================
    File 3: 25_concat_ws_delimiter.sql
    Target DB: employeedb
