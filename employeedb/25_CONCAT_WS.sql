@@ -1,3 +1,4 @@
+--ws means with separater
 --SELECT CONCAT_WS(':','One','Two','Three')
 /* One:Two:Three*/
 SELECT CONCAT_WS(' ',f_name,l_name,salary,dept) AS FullName FROM employees;
