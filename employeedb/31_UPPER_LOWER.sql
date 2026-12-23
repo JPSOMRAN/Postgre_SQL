@@ -4,6 +4,7 @@
 "ARJUN"
 "SUMAN"*/
 
+
 /* Space-separated (display names; skips NULLs) */
 SELECT CONCAT_WS(' ', UPPER(f_name), LOWER(l_name)) AS formatted_name
 FROM employees
