@@ -4,6 +4,7 @@
 --PTAIN
 
 --ADvanced
+
 /* Q: Return the first 2 characters of each employee's first name for 3 rows. */
 SELECT
     emp_id,
