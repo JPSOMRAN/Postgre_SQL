@@ -3,7 +3,6 @@
    Target DB: employeedb (standalone checks + employee column checks)
    ============================================================================ */
 
-
 /* 1. [TRIM + LENGTH]
    Q: How do you prove leading/trailing spaces were removed from '   ALRIGHT   '?
 */
