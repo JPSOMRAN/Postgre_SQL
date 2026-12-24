@@ -1,4 +1,5 @@
---Q1
+--Q1 SELECT empid,fname,lname,dept,salary 1st 5 people
+
 
 --SELECT
 --  emp_id,
