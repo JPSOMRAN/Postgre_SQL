@@ -1,5 +1,6 @@
 --Q4:keep empid:fname:UPPERCASE_dept_name
 
+
 SELECT
     CONCAT_WS(':', emp_id,f_name, UPPER(dept))
 	AS emp_summary
