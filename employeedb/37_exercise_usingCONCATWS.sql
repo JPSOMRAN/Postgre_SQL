@@ -1,6 +1,7 @@
 --Q1 SELECT empid,fname,lname,dept,salary 1st 5 people
 
 --SELECT
+
 --  emp_id,
 --  CONCAT_WS(':', emp_id, f_name, l_name, dept, salary) AS emp_summary
 --FROM employees
