@@ -1,5 +1,6 @@
 --SELECT LENGTH('   ALRIGHT   ')
 --13
 
+
 SELECT LENGTH( TRIM('   ALRIGHT   '))
 --7
