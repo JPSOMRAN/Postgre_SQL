@@ -1,5 +1,6 @@
 --Q2same as q1 but select whose empid=1
 
+
 --SELECT
 --    emp_id,
 --    CONCAT_WS(':', emp_id, f_name, l_name, dept, salary) AS emp_summary
