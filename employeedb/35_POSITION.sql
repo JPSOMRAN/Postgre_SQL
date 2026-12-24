@@ -1,5 +1,6 @@
 --SELECT POSITION('ON' in 'RONAN');
 --2
+
 SELECT
     POSITION('ON' IN 'RONAN') AS pos_on,                                   -- 2
     SUBSTRING('RONAN' FROM 1 FOR POSITION('ON' IN 'RONAN') - 1) AS before_on, -- 'R'
